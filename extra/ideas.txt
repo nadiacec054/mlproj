@@ -1,0 +1,24 @@
+Main Idea
+The user uploads an image of a food item, like turmeric, chili powder, milk, honey, rice, etc.
+The ML model checks the image and predicts whether the food looks:
+    Pure
+    Low Risk
+    Medium Risk
+    High Risk
+
+
+SAMPLE OUTPUT:
+Prediction: Adulterated
+Confidence: 86%
+Possible adulterant: Artificial color / starch / brick powder
+Health risk: Unsafe for regular consumption
+Suggested test: Iodine test / water test / visual inspection
+
+What Problem It Solves
+Food adulteration means mixing harmful or low-quality substances into food to increase quantity, improve appearance, or reduce cost.
+Examples:
+Turmeric → mixed with metanil yellow
+Chili powder → mixed with brick powder/artificial dye
+Milk → mixed with water/starch/detergent
+Honey → mixed with sugar syrup
+Rice → mixed with plastic-like grains
